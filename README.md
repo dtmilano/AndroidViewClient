@@ -25,10 +25,10 @@ It streamlines test script creation for Android applications by automating tasks
 
 **NOTE**: Pypi statistics are broken see [here](https://github.com/aclark4life/vanity/issues/22). The new statistics can be obtained from [BigQuery](https://bigquery.cloud.google.com/queries/culebra-tester).
 
-As of February 2024 we have reached:
+As of November 2026 we have reached:
 
 <p align="center">
-  <img src="https://github.com/dtmilano/AndroidViewClient/wiki/images/androidviewclient-culebra-2-million-downloads.png" alt="culebra 2 million downloads" width="80%" align="center">
+  <img src="https://github.com/dtmilano/AndroidViewClient/wiki/images/androidviewclient-culebra-3-million-downloads.png" alt="culebra 3 million downloads" width="80%" align="center">
 </p>
 
 Thanks to all who made it possible.
